@@ -1,0 +1,51 @@
+//npm install express mongoose bcrypt
+
+Test Case 1: User Registration
+
+Method: POST
+URL: http://localhost:3000/auth/register
+
+Input:
+{
+  "username": "student1",
+  "password": "12345"
+}
+
+Output:
+{
+  "message": "User registered successfully"
+}
+
+
+Test Case 2: User Login
+
+Method: POST
+URL: http://localhost:3000/auth/login
+
+Input:
+{
+  "username": "student1",
+  "password": "12345"
+}
+
+Output:
+{
+  "message": "Login successful"
+}
+
+
+Test Case 3: Invalid Login
+
+Method: POST
+URL: http://localhost:3000/auth/login
+
+Input:
+{
+  "username": "student1",
+  "password": "123"
+}
+
+Output:
+{
+  "message": "Invalid username or password"
+}
